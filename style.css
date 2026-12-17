@@ -1,0 +1,244 @@
+@font-face {
+    font-family: 'Pretendard';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/pretendard@1.0/Pretendard-Medium.woff2') format('woff2');
+    font-weight: 500;
+    font-display: swap; }
+
+ *{
+    margin: 0px;
+    padding: 0px;
+    list-style-type: none;
+    text-decoration: none;
+    position: relative;
+    }
+a{text-decoration: none; color: inherit;}
+
+.wrap{
+    justify-self: center;
+    width: 1440px;
+    height: 4330px;
+    margin: 0px;
+}
+/* 헤더 */
+
+header{
+    height: 100px;
+    background:white;
+}
+header .inner{
+    width: 1440px;
+    position: relative;
+    margin: auto;
+    padding-bottom: 20px;
+    padding: 0px;
+}   
+h1{
+    width: 172px;
+    height: 62px;
+    padding: 17px 42px ;
+}
+
+nav{
+    right: 76px;
+    top: 21px;
+    position: absolute;
+    z-index: 10;
+    border: 1px solid black;
+}
+
+nav > ul{
+    display: flex;
+    color: black;
+}
+
+nav > ul > li > a{
+    font-size: 20px;
+    font-family: 'Pretendard medium';
+    text-align: center;
+    display: block;
+    padding: 17px 0 17px 0;
+    width: 230px;
+    color: black; 
+    border: 1px solid black;
+}
+
+nav > ul > li> a:hover{
+    background: red;
+    color: #fff;
+}
+
+.sub a{
+    display: block;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+}
+
+.sub a:hover{
+    background: red;
+}
+
+.sub{display: none;}
+
+
+.menubg{
+    background: white;
+    top: 79px;
+    right: 76px;
+    display: none;
+    width: 930px;
+    height: 260px;
+    z-index: 5;
+    position: absolute;
+    
+}
+/* 바디 */
+.box{
+    width: 1440px;
+    height: 800px;
+    background-size: cover;
+    background-position: center;
+}
+.txt{
+    font-weight: 500pt;
+    letter-spacing: -5%;
+    position: relative;
+    text-align: center;
+}
+/* 박스1 */
+.box{
+    z-index: 1;
+}
+
+.box1{
+    background: linear-gradient(225deg , rgba(37, 0, 0, 1), rgba(102, 0, 0, 1))
+}
+/* 박스2 */
+.box2{
+    position: relative;
+    width: 100%;
+    background: blue;
+}
+.box2>.bg1{
+    z-index: 1;
+    position: absolute
+}
+
+.txt1{
+    color: white;
+    font-family: 'Pretendard medium';
+    font-size: 64px;
+    margin: 0px;
+    padding-top: 230px;
+    filter: drop-shadow(10px 6px 4px rgba(0, 0, 0, 0.25));
+    z-index: 10;
+}
+
+.txt2{
+    color: white;
+    font-family: 'Pretendard light';
+    font-size: 48px;
+    padding-top: 115px;
+    margin: 0px;
+    filter: drop-shadow(10px 6px 4px rgba(0, 0, 0, 0.25));
+    z-index: 10;
+}
+
+/* 박스3 */
+
+.box3 {background-image:url(./img/bg3.png)}
+
+.minibox {position: absolute;}
+
+.txt3{
+    color: black;
+    font-family: 'Pretendard medium';
+    font-size: 96px;
+    margin: 0px;
+    padding-top: 50px;
+}
+
+.txt4{
+    color: black;
+    font-family: 'Pretendard light';
+    font-size: 40px;
+    padding-top: 50px;
+    margin: 0px;
+}
+
+/* 박스4 */
+.box4{background-image:url(./img/bg4.png)}  
+.txt5{
+    color: black;
+    font-family: 'Pretendard semibold';
+    font-size: 40px;
+    padding-top: 110px;
+    margin: 0px;
+}
+ 
+/* 박스5 */
+.box5{
+    background: red;
+    }
+
+.miniboox1{
+    height: 400px;
+    width: 1440px;
+    display: flex;
+    justify-content: center;
+}
+.miniboox2{
+    height: 400px;
+    width: 1440px;
+    display: flex;
+    justify-content: center;
+}
+
+.in { 
+    background-color: white;
+    display: block;
+    width: 300px;
+    height: 300px;
+    position: relative;
+    border-radius: 51px;
+}
+.in img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform:translate(-50%,-50%);
+}
+
+
+.on1{margin-top: 70px;}
+.on2{
+    margin:70px 90px 0px 90px ;
+}
+.on3{margin-top: 70px;}
+.on4{margin-top: 27px;}
+.on5{ margin:27px 90px 0px 90px}
+.on6{margin-top: 27px;}
+
+/* 푸터 */
+footer{    
+    width: 1440px;
+    height: 230px;
+    background: red;
+    position: absolute;
+}
+h2{
+    justify-self: center;
+    margin-top: 47px;
+}
+.foot{
+    display: flex;
+}
+.foot p{
+    display: block;
+    margin: auto;
+    font-size: 32px;
+    font-family: 'Pretendard thin';
+    font-weight: 500pt;
+    letter-spacing: -5%;
+    position: relative;
+}
